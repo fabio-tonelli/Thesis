@@ -17,13 +17,13 @@ LATTICE = args.lattice
 # --- Lattice configurations -----------------------------
 CONFIG = {
     "SC": {
-        "input":  "/home/tonelli/Tesi/Multi_Dir/Results/2D_Results/2D_Results_SC.txt",
+        "input":  "Results/2D_Results/2D_Results_SC.txt",
         "output": "Frac_Dir_Plot_SC.png",
         "xlabel": r'$(\gamma_1 + \gamma_5)/2$',
         "vmin": 0, "vmax": 0.15,
     },
     "FCC": {
-        "input":  "/home/tonelli/Tesi/Multi_Dir/Results/2D_Results/2D_Results_FCC.txt",
+        "input":  "Results/2D_Results/2D_Results_FCC.txt",
         "output": "Frac_Dir_Plot_FCC.png",
         "xlabel": r'$(\gamma_2+\gamma_4)/2$',
         "vmin": 0, "vmax": 0.6,
@@ -71,5 +71,5 @@ axs[0].set_ylabel(r'$\gamma_3$', fontsize=14)
 cbar = fig.colorbar(im, ax=axs, shrink=0.9)
 cbar.set_label('fraction of directions', rotation=90, labelpad=20)
 
-fig.savefig(f"/home/tonelli/Tesi/Multi_Dir/Plots/Frac_Dir_Plots/{cfg["output"]}", dpi=150, bbox_inches='tight')
+fig.savefig(f"Plots/Frac_Dir_Plots/{cfg["output"]}", dpi=150, bbox_inches='tight')
 plt.show()

@@ -19,12 +19,12 @@ LATTICE = args.lattice
 # --- Lattice configurations -----------------------------
 CONFIG = {
     "SC": {
-        "input":  "/home/tonelli/Tesi/Multi_Dir/Results/2D_Results/2D_Results_SC.txt",
+        "input":  "Results/2D_Results/2D_Results_SC.txt",
         "output": "Color_Map_Plot_SC.png",
         "xlabel": r"$(\gamma_1 + \gamma_5)/2$",
     },
     "FCC": {
-        "input":  "/home/tonelli/Tesi/Multi_Dir/Results/2D_Results/2D_Results_FCC.txt",
+        "input":  "Results/2D_Results/2D_Results_FCC.txt",
         "output": "Color_Map_Plot_FCC.png",
         "xlabel": r"$(\gamma_2 + \gamma_4)/2$",
     },
@@ -148,7 +148,7 @@ if c is not None:
 ax.text(0.1, 1.85, LATTICE, fontsize=15, bbox=box_style)
 
 plt.tight_layout()
-plt.savefig(f"/home/tonelli/Tesi/Multi_Dir/Plots/Color_Map_Plots/{cfg["output"]}", dpi=150, bbox_inches='tight')
+plt.savefig(f"Plots/Color_Map_Plots/{cfg["output"]}", dpi=150, bbox_inches='tight')
 plt.show()
 
 

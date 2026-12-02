@@ -37,7 +37,7 @@ for file_number in range(N_Files):
         # which are all set again below)
         ax.cla()
 
-        fname = f"/home/tonelli/Tesi/Multi_Dir/Results/Sphere_Results/Sphere_Results_{lattice}/{file_number}_Sphere_Results_{lattice}.txt"
+        fname = f"Results/Sphere_Results/Sphere_Results_{lattice}/{file_number}_Sphere_Results_{lattice}.txt"
         try:
             qx, qy, qz, label = np.loadtxt(fname, unpack=True)
         except FileNotFoundError:
@@ -66,7 +66,7 @@ for file_number in range(N_Files):
         # ax.set_proj_type('ortho')
 
     # Save the figure for this file
-    fig.savefig(f"/home/tonelli/Tesi/Multi_Dir/Plots/Sphere_Plots/Sphere_Plot_{file_number}.png", dpi=200)
+    fig.savefig(f"Plots/Sphere_Plots/Sphere_Plot_{file_number}.png", dpi=200)
     # plt.show()
  
     
